@@ -1,0 +1,28 @@
+[project]
+name = "heart-prediction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ziad ibrahem", email = "ziadibrahem02-source" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.168.1",
+    "mlflow>=3.18.1",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "scikit-learn>=1.9.1",
+    "structlog>=26.1.0",
+]
+
+[project.scripts]
+train = "heart_prediction.train:main"
+register = "heart_prediction.register:main"
+export = "heart_prediction.export:main"
+predict = "heart_prediction.predict:main"
+
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"

@@ -1,0 +1,12 @@
+﻿# Python & uv
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+
+# MLflow & Exported Model Artifacts
+model/
+mlruns/
+mlflow.db
