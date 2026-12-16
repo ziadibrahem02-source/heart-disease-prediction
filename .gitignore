@@ -10,3 +10,5 @@ build/
 model/
 mlruns/
 mlflow.db
+
+mlartifacts/
